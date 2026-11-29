@@ -1,0 +1,6 @@
+{
+  "name": "La inteligencia y la soledad — El poder de estar solo",
+  "description": "Plataforma interactiva de español nivel B1–B2 basada en el vídeo sobre la inteligencia, la cognición introspectiva y la soledad, con traducción al armenio al hacer clic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
